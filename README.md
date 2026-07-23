@@ -1,3 +1,42 @@
+# NEMU2021
+
+This repository was migrated from Gitee to GitHub as part of my personal learning archive and project portfolio.
+
+It contains an ICS2021 programming assignment codebase centered on NEMU, a teaching-oriented x86 emulator, plus related testcases, a simplified kernel, and demo games.
+
+## Repository Links
+
+- Gitee source: https://gitee.com/niuzeyu666/NEMU2021
+- GitHub mirror: https://github.com/niuzeyu666/NEMU2021
+
+## Quick Start
+
+Common Make targets in this repository:
+
+```bash
+make nemu
+make testcase
+make kernel
+make game
+make run
+make test
+make clean
+```
+
+Notes:
+
+- This project is mainly designed for a Linux-like development environment.
+- Some build targets may depend on course-specific toolchains, generated files, or local environment variables.
+- The original course README is preserved below for context.
+
+## Learning Notes
+
+- Emulator basics: CPU state, instruction execution, memory, devices, and debugging monitor.
+- Systems programming practice: C, Makefile-based builds, testcases, kernel components, and low-level runtime behavior.
+- GitHub management practice: preserving history from Gitee, improving README documentation, and using GitHub as a public project archive.
+
+---
+
 # ICS2021 Programming Assignment
 
 This project is the programming assignment of the class ICS(Introduction to Computer System) in College of Intelligence and Computing, Tianjin Univerisity.
